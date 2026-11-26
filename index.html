@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aishu Tanaki — Discord bots and websites</title>
+<meta name="description" content="Aishu Tanaki builds Discord bots for communities and stores, and the websites that go with them. HTML, CSS, Python, JavaScript, React.">
+<meta name="theme-color" content="#0b0a24">
+<meta property="og:title" content="Aishu Tanaki">
+<meta property="og:description" content="Discord bots and websites, built by someone who also runs the servers.">
+<meta property="og:image" content="assets/avatar-og.jpg">
+<link rel="icon" href="assets/avatar.webp">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/bricolage-grotesque-800-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans-400-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/avatar.webp">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/motion.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="#top"><img src="assets/avatar.webp" alt="" width="34" height="34" decoding="async">Aishu Tanaki</a>
+  <nav aria-label="Sections">
+    <a href="#about">about</a>
+    <a href="#skills">skills</a>
+    <a href="#experience">work</a>
+    <a href="#communities">servers</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+<div class="shell">
+  <aside class="rail">
+    <a class="brand" href="#top"><img src="assets/avatar.webp" alt="" width="34" height="34" decoding="async">Aishu Tanaki</a>
+
+    <nav aria-label="Sections">
+      <a href="#about"><span>01</span>about</a>
+      <a href="#skills"><span>02</span>skills</a>
+      <a href="#experience"><span>03</span>experience</a>
+      <a href="#communities"><span>04</span>communities</a>
+      <a href="#contact"><span>05</span>contact</a>
+    </nav>
+
+    <p class="rail-foot"><span class="dot"></span>Open for bot and site work.<br>WIB · replies most evenings.</p>
+  </aside>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas id="aurora" aria-hidden="true"></canvas>
+
+      <p class="eyebrow"><i></i>Taking Discord bot and website requests</p>
+
+      <div class="hero-grid">
+        <div>
+          <h1 class="display">
+            <span class="line"><span>I make</span></span>
+            <span class="line"><span><em>Discord bots</em></span></span>
+            <span class="line"><span>and websites.</span></span>
+          </h1>
+
+          <p class="hero-lede">
+            Bots that fit your server and your rules. Pages that load before people
+            get bored. Built in HTML, CSS, Python, JavaScript and React.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--solid" href="#about">
+              Try the demo bot
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn" href="#experience">See my experience</a>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <img src="assets/avatar.webp" alt="Aishu Tanaki" width="416" height="416" fetchpriority="high" decoding="async">
+          <figcaption class="tag"><b>●</b> online</figcaption>
+        </figure>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Discord bots</span><span>Fast pages</span><span>React when needed</span>
+          <span>Indonesian</span><span>English</span><span>Tagalog, still learning</span>
+          <span>Discord bots</span><span>Fast pages</span><span>React when needed</span>
+          <span>Indonesian</span><span>English</span><span>Tagalog, still learning</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <p class="kicker" data-reveal>Hello</p>
+      <h2 data-reveal>Hi, I'm Aishu.</h2>
+
+      <div class="about">
+        <div data-reveal style="--delay: 80ms">
+          <p>
+            I build Discord bots for communities and stores, and websites to go
+            with them. Mostly that means moderation, tickets, storefronts, and
+            the small things people ask for at 1am.
+          </p>
+          <p>
+            I code in HTML, CSS, Python, JavaScript and React.js. I speak
+            Indonesian and English, and I'm still learning Tagalog. I'm also
+            setting up my PC for Roblox Studio, so games are on the list.
+          </p>
+        </div>
+
+        <div class="chat spot" data-reveal style="--delay: 160ms">
+          <div class="chat-top">
+            <img src="assets/avatar.webp" alt="" width="22" height="22" decoding="async">
+            <strong>Aishu</strong>
+            <span class="tag">demo</span>
+          </div>
+
+          <div class="chat-log" id="chatLog" role="log" aria-live="polite" aria-label="Demo bot conversation">
+            <div class="msg msg--bot">
+              <span class="who">Aishu</span>
+              Hi, I'm Aishu. I build Discord bots for communities and stores, and
+              websites to go with them. Try <code>/skills</code> or <code>/work</code>.
+            </div>
+          </div>
+
+          <div class="chips" id="chips">
+            <button class="chip" type="button" data-cmd="/skills">/skills</button>
+            <button class="chip" type="button" data-cmd="/work">/work</button>
+            <button class="chip" type="button" data-cmd="/servers">/servers</button>
+            <button class="chip" type="button" data-cmd="/hire">/hire</button>
+          </div>
+
+          <form class="chat-form" id="chatForm" autocomplete="off">
+            <label class="sr" for="chatInput">Send a slash command</label>
+            <input id="chatInput" name="cmd" placeholder="Type /skills or /hire" maxlength="80">
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <p class="kicker" data-reveal>Skills</p>
+      <h2 data-reveal>What I actually use.</h2>
+      <p class="section-lede" data-reveal style="--delay: 80ms">
+        No badge wall. These are the things I reach for when someone hands me a
+        server or a blank page.
+      </p>
+
+      <div class="skill-grid" data-reveal-group>
+        <article class="skill-card spot">
+          <h3>Languages I code in <b>05</b></h3>
+          <ul>
+            <li>HTML <span>pages</span></li>
+            <li>CSS <span>style</span></li>
+            <li>Python <span>bots</span></li>
+            <li>JavaScript <span>logic</span></li>
+            <li>React.js <span>apps</span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card spot">
+          <h3>What I build <b>03</b></h3>
+          <ul>
+            <li>Discord bots <span>for servers</span></li>
+            <li>Websites <span>fast pages</span></li>
+            <li>Roblox games <span>coming soon</span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card spot">
+          <h3>Languages I speak <b>03</b></h3>
+          <ul>
+            <li>Indonesian <span>native</span></li>
+            <li>English <span>fluent</span></li>
+            <li>Tagalog <span>still learning</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="wheel-wrap" data-reveal style="--delay: 120ms">
+        <div class="wheel" id="wheel" aria-label="Skill wheel — spins on its own, drag it to throw it">
+          <div class="wheel-core"></div>
+          <div class="wheel-ring"></div>
+        </div>
+        <div>
+          <p style="margin: 0 0 0.4rem; font-weight: 600;">It spins on its own</p>
+          <p class="wheel-hint">
+            Five things I keep sharp. It is a wheel because a list of logos felt
+            dishonest — I am better at some of these than others.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <p class="kicker" data-reveal>Experience</p>
+      <h2 data-reveal>Where I've been.</h2>
+      <p class="section-lede" data-reveal style="--delay: 80ms">
+        There's more, but I can only show proof for four, so these are the four.
+      </p>
+
+      <ol class="timeline" data-reveal-group>
+        <li class="job">
+          <span class="num">01</span>
+          <div>
+            <h3>Founder<small>Solid Penuh Ratman Store</small></h3>
+            <p>Started the store and ran it for almost two years.</p>
+          </div>
+          <span class="dur">1y 8m</span>
+        </li>
+        <li class="job">
+          <span class="num">02</span>
+          <div>
+            <h3>Co-founder<small>Harbid Store</small></h3>
+            <p>Helped start and run the store.</p>
+          </div>
+          <span class="dur">3m</span>
+        </li>
+        <li class="job">
+          <span class="num">03</span>
+          <div>
+            <h3>Manager and developer<small>Zyre Bot Development</small></h3>
+            <p>Led and built Discord bots as part of the team.</p>
+          </div>
+          <span class="dur">1m</span>
+        </li>
+        <li class="job">
+          <span class="num">04</span>
+          <div>
+            <h3>Founder<small>Aishu Studio</small></h3>
+            <p>A Discord community and project I started in November 2026.</p>
+          </div>
+          <span class="dur">2w</span>
+        </li>
+        <li class="job job--locked">
+          <span class="num">05</span>
+          <div>
+            <h3>More work<small>Not listed</small></h3>
+            <p>There's more, but I can't show proof for it.</p>
+          </div>
+          <span class="dur">locked</span>
+        </li>
+      </ol>
+    </section>
+
+    <section id="communities">
+      <p class="kicker" data-reveal>Communities</p>
+      <h2 data-reveal>Come hang out.</h2>
+
+      <div class="community-grid" data-reveal-group>
+        <a class="community" href="https://discord.gg/W8ZvuqHXSt" target="_blank" rel="noopener">
+          <span class="badge"><img src="assets/guild-studio-64.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+          <h3>Aishu Studio</h3>
+          <p>My project server. Where bot builds and site work get planned. Founded November 2026.</p>
+          <span class="go">Join the server →</span>
+        </a>
+
+        <a class="community" href="https://discord.gg/tb8ExDW9Qe" target="_blank" rel="noopener">
+          <span class="badge"><img src="assets/guild-playground-64.webp" alt="" width="64" height="64" loading="lazy" decoding="async"></span>
+          <h3>Aishu Playground</h3>
+          <p>A social community where we talk and play together. Started August 2026.</p>
+          <span class="go">Join the server →</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <p class="kicker" data-reveal>Contact</p>
+      <h2 data-reveal>Want a bot or a site?</h2>
+      <p data-reveal style="--delay: 80ms">
+        Join Aishu Playground and send me a message. Tell me what you need and
+        what it should do, and I'll tell you what's possible.
+      </p>
+      <a class="btn btn--solid" href="https://discord.gg/tb8ExDW9Qe" target="_blank" rel="noopener" data-reveal style="--delay: 140ms">
+        Message me on Discord
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <footer class="foot">
+      <span>Aishu Tanaki, 2026.</span>
+      <span>Built by hand. <a href="#top">Back to top</a></span>
+    </footer>
+  </main>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

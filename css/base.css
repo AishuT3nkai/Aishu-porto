@@ -1,0 +1,270 @@
+/* base.css — reset, page shell, and the layout grid the whole site sits on */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+  background: var(--night);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  color: var(--ink);
+  font: 400 1.0625rem/1.62 var(--text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* grain: a 4KB pre-baked PNG tile instead of a live SVG turbulence filter —
+   the filter rasterised on every layer promotion, this costs one decode */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9;
+  opacity: 0.045;
+  background-image: url("../assets/noise.png");
+  background-repeat: repeat;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--ice);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+::selection {
+  background: var(--blush);
+  color: var(--night);
+}
+
+:focus-visible {
+  outline: 3px solid var(--blush);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 30;
+  padding: 0.7rem 1.1rem;
+  border-radius: 10px;
+  background: var(--ice);
+  color: var(--night);
+  font-weight: 600;
+  transition: top 180ms var(--ease);
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+/* ---- shell ---------------------------------------------------------- */
+
+.shell {
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 3rem);
+  max-width: 74rem;
+  margin-inline: auto;
+  padding-inline: var(--gut);
+}
+
+.rail {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-block: 2.6rem 2rem;
+}
+
+main {
+  min-width: 0;
+  padding-block: clamp(2rem, 5vw, 4rem) 0;
+}
+
+section {
+  position: relative;
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+
+section + section {
+  border-top: 1px solid var(--line-soft);
+}
+
+/* ---- rail ----------------------------------------------------------- */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+}
+
+.rail nav {
+  display: grid;
+  gap: 0.15rem;
+  margin-block: 2.4rem auto;
+}
+
+.rail nav a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.42rem 0;
+  color: var(--dim);
+  font-size: 0.94rem;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 200ms var(--ease), padding-left 260ms var(--ease);
+}
+
+.rail nav a span {
+  font-size: 0.72rem;
+  color: var(--line);
+  font-variant-numeric: tabular-nums;
+  transition: color 200ms var(--ease);
+}
+
+.rail nav a:hover,
+.rail nav a:focus-visible {
+  color: var(--ink);
+  padding-left: 0.4rem;
+}
+
+.rail nav a.is-current {
+  color: var(--ice);
+}
+
+.rail nav a.is-current span {
+  color: var(--blush);
+}
+
+.rail-foot {
+  font-size: 0.8rem;
+  color: var(--dim);
+  line-height: 1.5;
+}
+
+.rail-foot .dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 0.45rem;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 0 rgba(61, 220, 132, 0.55);
+  animation: pulse 2.8s infinite;
+}
+
+/* ---- mobile top bar -------------------------------------------------- */
+
+.topbar {
+  display: none;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem var(--gut);
+  background: rgba(11, 10, 36, 0.82);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.topbar nav {
+  display: flex;
+  gap: 0.9rem;
+  font-size: 0.82rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+@media (max-width: 44rem) {
+  .topbar {
+    gap: 0.6rem;
+    padding-block: 0.65rem;
+  }
+
+  .topbar .brand {
+    flex-shrink: 0;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+
+  .topbar nav {
+    gap: 0.7rem;
+    font-size: 0.78rem;
+    mask-image: linear-gradient(90deg, #000 82%, transparent);
+  }
+}
+
+.topbar nav::-webkit-scrollbar {
+  display: none;
+}
+
+.topbar nav a {
+  color: var(--dim);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.topbar nav a.is-current {
+  color: var(--ice);
+}
+
+@media (max-width: 60rem) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .rail {
+    display: none;
+  }
+
+  .topbar {
+    display: flex;
+  }
+
+  main {
+    padding-top: 1rem;
+  }
+}

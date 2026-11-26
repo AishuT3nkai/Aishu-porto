@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Aishu Tanaki — Discord bot & website developer",
+    "description": "I build Discord bots for communities and stores, and websites to go with them. Plain work, no fluff.",
+    "ogImage": "/og.png"
+  },
+  "hero": {
+    "eyebrow": "Discord bot + website developer",
+    "headlineLines": [
+      "I build bots",
+      "and sites that",
+      "go with them."
+    ],
+    "lede": "Discord bots for communities and stores, and the websites that go with them. I keep it simple and I ship.",
+    "primaryCta": {
+      "label": "Join Aishu Playground",
+      "href": "https://discord.gg/tb8ExDW9Qe"
+    },
+    "secondaryCta": {
+      "label": "See what I've built",
+      "href": "#experience"
+    },
+    "status": "Building Aishu Studio, learning Roblox Studio."
+  },
+  "about": {
+    "heading": "Hey, I'm Aishu",
+    "paragraphs": [
+      "I make Discord bots. Some for communities, some for stores that need a bot handling the boring stuff.",
+      "Then I build the website that goes with it, so the whole thing feels like one piece.",
+      "Mostly HTML, CSS, Python, JavaScript and React.js. Roblox Studio is the new thing I'm picking up.",
+      "No big team, no big promises. Just work I can point at."
+    ],
+    "demo": {
+      "prompt": "This is what the demo bot says when you talk to it.",
+      "replies": [
+        {
+          "command": "/hello",
+          "text": "Hi, I'm Aishu. I build Discord bots for communities and stores, and websites to go with them."
+        },
+        {
+          "command": "/what",
+          "text": "Bots for Discord servers and stores, plus the site that ties it together."
+        },
+        {
+          "command": "/stack",
+          "text": "HTML, CSS, Python, JavaScript, React.js. Roblox Studio is next on the list."
+        }
+      ]
+    }
+  },
+  "skills": {
+    "heading": "What I work with",
+    "languages": [
+      { "name": "HTML", "note": "Structure, the starting point for every site." },
+      { "name": "CSS", "note": "Making things look right on any screen." },
+      { "name": "Python", "note": "Where the bot logic lives." },
+      { "name": "JavaScript", "note": "Interaction and the parts that move." },
+      { "name": "React.js", "note": "For sites that need to do more." },
+      { "name": "Roblox Studio", "note": "Learning it now." }
+    ],
+    "builds": [
+      { "name": "Community bots", "blurb": "Bots that run a Discord server without you babysitting it." },
+      { "name": "Store bots", "blurb": "Bots for shops that need orders and updates handled." },
+      { "name": "Websites", "blurb": "Sites that go with the bot, built in the same plain style." }
+    ],
+    "speaks": [
+      { "name": "Indonesian", "note": "Fluent." },
+      { "name": "English", "note": "Fluent." },
+      { "name": "Tagalog", "note": "Learning." }
+    ]
+  },
+  "experience": {
+    "heading": "Where I've worked",
+    "intro": "Short list, all real. The rest stays locked until I can prove it.",
+    "items": [
+      {
+        "index": "01",
+        "role": "Founder",
+        "org": "Solid Penuh Ratman Store",
+        "blurb": "Started it, ran it, built what it needed.",
+        "duration": "1y 8m"
+      },
+      {
+        "index": "02",
+        "role": "Co-founder",
+        "org": "Harbid Store",
+        "blurb": "Built it up alongside a partner, short but real.",
+        "duration": "3m"
+      },
+      {
+        "index": "03",
+        "role": "Manager & developer",
+        "org": "Zyre Bot Development",
+        "blurb": "Managed the work and wrote the code.",
+        "duration": "1m"
+      },
+      {
+        "index": "04",
+        "role": "Founder",
+        "org": "Aishu Studio",
+        "blurb": "My own studio, started Nov 2026. This is where I'm putting everything now.",
+        "duration": "2 weeks"
+      },
+      {
+        "index": "05",
+        "role": "More work",
+        "org": "Locked",
+        "blurb": "There's more, but no proof to show yet. It stays locked until there is.",
+        "duration": "—"
+      }
+    ]
+  },
+  "communities": {
+    "heading": "Where to find me",
+    "items": [
+      {
+        "name": "Aishu Studio",
+        "blurb": "The project server. Where the work gets built and shown.",
+        "href": "https://discord.gg/W8ZvuqHXSt",
+        "since": "Nov 2026"
+      },
+      {
+        "name": "Aishu Playground",
+        "blurb": "The social server. Hang out, talk, and DM me here.",
+        "href": "https://discord.gg/tb8ExDW9Qe",
+        "since": "Aug 2026"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Come say hi",
+    "body": "Join Aishu Playground and send me a DM. That's the whole process — no forms, no queues.",
+    "cta": {
+      "label": "Join Aishu Playground",
+      "href": "https://discord.gg/tb8ExDW9Qe"
+    },
+    "footer": "Aishu Tanaki — bots, sites, and whatever I learn next."
+  }
+}
